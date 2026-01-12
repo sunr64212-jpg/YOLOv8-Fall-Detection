@@ -1,0 +1,9 @@
+dataset/
+falldataset/
+yolo_falldataset/
+runs/
+__pycache__/
+*.pt
+.idea/
+venv/
+*.whl
